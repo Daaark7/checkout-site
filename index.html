@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Pagamento</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f0f0f0; padding: 20px; }
+    .container { max-width: 420px; margin: auto; background: #fff; padding: 25px; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    h2 { text-align: center; margin-bottom: 20px; }
+    .price-box { background: #000; color: #fff; padding: 12px; text-align: center; border-radius: 10px; margin-bottom: 20px; font-size: 18px; }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input { width: 100%; padding: 12px; margin-top: 6px; border-radius: 10px; border: 1px solid #ccc; }
+    .pix-button { width: 100%; background: #32cd32; color: #fff; padding: 14px; border: none; border-radius: 10px; cursor: pointer; margin-top: 20px; font-size: 16px; }
+    .pix-button:hover { background: #2bb32b; }
+    .card-button { width: 100%; background: #000; color: #fff; padding: 14px; border: none; border-radius: 10px; cursor: pointer; margin-top: 10px; font-size: 16px; }
+    .card-button:hover { background: #333; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Checkout Seguro</h2>
+
+    <div class="price-box">Produto: R$ 29,90</div>
+
+    <form>
+      <label>Nome Completo</label>
+      <input type="text" placeholder="Seu nome" required />
+
+      <label>Email</label>
+      <input type="email" placeholder="Seu email" required />
+
+      <label>Telefone</label>
+      <input type="text" placeholder="(00) 00000-0000" required />
+
+      <button type="button" class="pix-button">Pagar com PIX</button>
+      <button type="button" class="card-button">Pagar com Cartão</button>
+    </form>
+  </div>
+</body>
+</html>
